@@ -1,0 +1,20 @@
+# Ignore model weights
+*.pt
+*.safetensors
+
+# Ignore datasets
+*.jsonl
+*.csv
+*.txt
+*/processed/
+*/data/
+*/models/
+*/onegap/
+*/smart_infill_data/
+*/smart_infill_onegap_data/
+
+# Ignore temp files
+*.tmp
+*.log
+.ipynb_checkpoints/
+__pycache__/
